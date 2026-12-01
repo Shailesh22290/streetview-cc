@@ -1,0 +1,432 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Central Library virtual tour — navy + marigold theme.
+
+   Loaded after style.css and overrides only the tour chrome (title bar,
+   scene list, toggles, view controls, hotspots). The Marzipano panorama
+   itself and all of index.js are untouched.
+   ═══════════════════════════════════════════════════════════════════ */
+
+:root {
+  --navy: #0F1B33;
+  --navy-soft: rgba(15, 27, 51, 0.82);
+  --navy-glass: rgba(15, 27, 51, 0.72);
+  --gold: #E2A227;
+  --ring: rgba(255, 255, 255, 0.14);
+  --shadow: 0 10px 34px rgba(2, 6, 18, 0.42);
+}
+
+html, body {
+  font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background: var(--navy);
+}
+
+/* The original rule has `top: z0`, which is invalid and only works by
+   accident. Pin the panorama properly. */
+#pano { top: 0; }
+
+/* Every chrome icon ships as a dark PNG. Flip them to white once here. */
+#autorotateToggle .icon,
+#fullscreenToggle .icon,
+#sceneListToggle .icon,
+.viewControlButton .icon {
+  filter: brightness(0) invert(1);
+  opacity: 0.92;
+}
+
+/* ── Round glass buttons (menu · autorotate · fullscreen) ────────── */
+#sceneListToggle,
+#autorotateToggle,
+#fullscreenToggle {
+  top: 16px;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 999px;
+  background: var(--navy-glass);
+  border: 1px solid var(--ring);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+}
+#sceneListToggle { left: 16px; }
+#fullscreenToggle { right: 16px; }
+/* The base stylesheet hides autorotate outright, so the drift can never be
+   paused. Surface it next to fullscreen. */
+#autorotateToggle { display: block; right: 16px; }
+body.fullscreen-enabled #autorotateToggle { right: 66px; }
+
+.no-touch #sceneListToggle:hover,
+.no-touch #autorotateToggle:hover,
+.no-touch #fullscreenToggle:hover {
+  background: var(--navy);
+  border-color: rgba(226, 162, 39, 0.55);
+  transform: translateY(-1px);
+}
+
+/* Marigold fill signals "this is currently on" (spinning / fullscreen / open) */
+#sceneListToggle.enabled,
+#autorotateToggle.enabled,
+#fullscreenToggle.enabled {
+  background: var(--gold);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+#sceneListToggle.enabled .icon,
+#autorotateToggle.enabled .icon,
+#fullscreenToggle.enabled .icon {
+  filter: none;
+  opacity: 1;
+}
+
+/* Centre the icons inside the round buttons */
+#sceneListToggle .icon,
+#autorotateToggle .icon,
+#fullscreenToggle .icon {
+  top: 50%;
+  left: 50%;
+  right: auto;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+}
+#sceneListToggle .text { display: none; }
+
+.mobile #sceneListToggle,
+.mobile #autorotateToggle,
+.mobile #fullscreenToggle { width: 46px; height: 46px; }
+.mobile #sceneListToggle .icon,
+.mobile #autorotateToggle .icon,
+.mobile #fullscreenToggle .icon {
+  top: 50%; left: 50%; margin: -11px 0 0 -11px; width: 22px; height: 22px;
+}
+
+/* ── Scene name pill ─────────────────────────────────────────────── */
+#titleBar,
+body.multiple-scenes #titleBar,
+body.fullscreen-enabled #titleBar {
+  top: 16px;
+  left: 50%;
+  right: auto;
+  height: 42px;
+  transform: translateX(-50%);
+  max-width: min(46vw, 420px);
+}
+#titleBar .sceneName {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 42px;
+  line-height: 1;
+  margin: 0;
+  padding: 0 20px;
+  border-radius: 999px;
+  background: var(--navy-glass);
+  border: 1px solid var(--ring);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-shadow: none;   /* the pill provides the contrast now */
+}
+/* Marigold locator dot in front of the scene name */
+#titleBar .sceneName::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 3px rgba(226, 162, 39, 0.22);
+}
+.mobile #titleBar .sceneName { font-size: 13px; padding: 0 16px; }
+
+/* On narrow screens the pill would collide with the round buttons */
+@media (max-width: 560px) {
+  #titleBar, body.multiple-scenes #titleBar { max-width: calc(100vw - 170px); }
+}
+
+/* ── Back to the library site ────────────────────────────────────── */
+#backToSite {
+  position: absolute;
+  bottom: 18px;
+  left: 16px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 18px 0 14px;
+  border-radius: 999px;
+  background: var(--navy-glass);
+  border: 1px solid var(--ring);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.no-touch #backToSite:hover { background: var(--navy); color: #fff; }
+#backToSite .back-arrow { color: var(--gold); font-size: 19px; line-height: 1; }
+
+/* ── Scene list panel ────────────────────────────────────────────── */
+#sceneList {
+  top: 70px;
+  left: -278px;
+  width: 278px;
+  padding-top: 0;
+  max-height: calc(100% - 130px);
+  overflow: visible;
+}
+#sceneList.enabled { margin-left: 278px; }
+
+#sceneList .scenes {
+  max-height: calc(100vh - 130px);
+  overflow-y: auto;
+  padding: 8px;
+  border-radius: 0 16px 16px 0;
+  background: var(--navy-soft);
+  border: 1px solid var(--ring);
+  border-left: none;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* A heading so the panel reads as "viewpoints", not a bare list */
+#sceneList .scenes::before {
+  content: 'Viewpoints';
+  display: block;
+  padding: 8px 12px 10px;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+#sceneList .scene {
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 2px;
+}
+#sceneList .scene .text {
+  display: flex;
+  align-items: center;
+  height: auto;
+  padding: 9px 13px;
+  line-height: 1.3;
+  border-radius: 10px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13.5px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.no-touch #sceneList .scene:hover { background: transparent; }
+.no-touch #sceneList .scene:hover .text {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+/* Current viewpoint: marigold text with a marigold rail on the left */
+#sceneList .scene.current { background: transparent; }
+#sceneList .scene.current .text {
+  background: rgba(226, 162, 39, 0.14);
+  box-shadow: inset 3px 0 0 var(--gold);
+  color: var(--gold);
+  font-weight: 700;
+}
+
+#sceneList .scenes::-webkit-scrollbar { width: 8px; }
+#sceneList .scenes::-webkit-scrollbar-track { background: transparent; }
+#sceneList .scenes::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+}
+#sceneList .scenes::-webkit-scrollbar-thumb:hover { background: rgba(226, 162, 39, 0.5); }
+
+.mobile #sceneList { top: 0; left: -100%; max-height: 100%; }
+.mobile #sceneList .scenes {
+  height: 100%;
+  max-height: 100vh;
+  padding-top: 72px;
+  border-radius: 0;
+  border: none;
+}
+
+/* ── View controls: one cluster instead of six loose squares ─────── */
+#viewControls {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9;
+  display: none;
+  gap: 4px;
+  padding: 5px;
+  border-radius: 999px;
+  background: var(--navy-glass);
+  border: 1px solid var(--ring);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+body.view-control-buttons #viewControls { display: flex; }
+
+/* Neutralise the original absolute positioning and margin-left offsets */
+.viewControlButton,
+body.view-control-buttons .viewControlButton,
+.viewControlButton-1, .viewControlButton-2, .viewControlButton-3,
+.viewControlButton-4, .viewControlButton-5, .viewControlButton-6 {
+  position: relative;
+  bottom: auto;
+  left: auto;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 999px;
+  background: transparent;
+  transition: background 0.15s ease;
+}
+.no-touch .viewControlButton:hover { background: rgba(255, 255, 255, 0.13); }
+.viewControlButton:active { background: var(--gold); }
+.viewControlButton:active .icon { filter: none; }
+
+.viewControlButton .icon {
+  position: static;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+
+/* A hairline between the look controls and the zoom controls */
+.viewControlButton-5 { margin-left: 6px !important; }
+.viewControlButton-5::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 8px;
+  bottom: 8px;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+@media (max-width: 600px) {
+  body.view-control-buttons #viewControls { display: none; }
+}
+
+/* ── Hotspots ────────────────────────────────────────────────────── */
+/* The arrow that walks you to the next viewpoint: marigold, with a soft
+   pulse so it is findable against a busy photograph. */
+.link-hotspot-icon {
+  filter: drop-shadow(0 3px 10px rgba(2, 6, 18, 0.55));
+}
+.link-hotspot { opacity: 0.85; }
+.no-touch .link-hotspot:hover { opacity: 1; }
+
+.link-hotspot-tooltip,
+.info-hotspot .info-hotspot-header,
+.info-hotspot-modal .info-hotspot-header {
+  background: var(--navy-soft);
+  border: 1px solid var(--ring);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.desktop.no-touch .info-hotspot .info-hotspot-header:hover { background: var(--gold); }
+.desktop.no-touch .info-hotspot .info-hotspot-header:hover .info-hotspot-title { color: var(--navy); }
+
+.info-hotspot .info-hotspot-icon-wrapper,
+.info-hotspot .info-hotspot-close-wrapper { background: transparent; }
+.info-hotspot-modal .info-hotspot-text { background: var(--navy-soft); border-radius: 12px; }
+
+/* ── Back button ─────────────────────────────────────────────────── */
+/* Shown only once there is somewhere to go back to (index.js toggles it).
+   This is the safety net for the 24 one-way arrows in the tour data. */
+#backButton {
+  position: absolute;
+  bottom: 18px;
+  right: 16px;
+  z-index: 10;
+  display: none;               /* index.js switches this to flex */
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 18px 0 14px;
+  border-radius: 999px;
+  background: var(--navy-glass);
+  border: 1px solid var(--ring);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 13px;
+  font-weight: 600;
+}
+.no-touch #backButton:hover {
+  background: var(--gold);
+  border-color: rgba(255, 255, 255, 0.35);
+  color: var(--navy);
+}
+#backButton .back-chevron { font-size: 19px; line-height: 1; color: var(--gold); }
+.no-touch #backButton:hover .back-chevron { color: var(--navy); }
+
+/* Keep it clear of the view-control cluster on narrow screens */
+@media (max-width: 720px) {
+  #backButton { bottom: 64px; }
+}
+
+/* ── "Still loading tiles" indicator ─────────────────────────────── */
+/* Marzipano streams each face up to 2048px, so on a slow link you would
+   otherwise stare at a blurry 256px fallback with no explanation. Driven by
+   the stage's renderComplete event in index.js. */
+#tourLoading {
+  position: absolute;
+  top: 68px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-6px);
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 16px 7px 13px;
+  border-radius: 999px;
+  background: var(--navy-glass);
+  border: 1px solid var(--ring);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  opacity: 0;
+  pointer-events: none;                 /* never blocks a drag */
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+#tourLoading.visible { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+#tourLoading .tour-spin {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-top-color: var(--gold);
+  animation: tour-spin 0.8s linear infinite;
+}
+@keyframes tour-spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 560px) {
+  #tourLoading { top: auto; bottom: 110px; font-size: 11px; }
+  #tourLoading .tour-loading-text { display: none; }   /* spinner alone on phones */
+  #tourLoading { padding: 8px; }
+}

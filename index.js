@@ -36,6 +36,9 @@
   var sceneElements = document.querySelectorAll('#sceneList .scene');
   var sceneListToggleElement = document.querySelector('#sceneListToggle');
   var autorotateToggleElement = document.querySelector('#autorotateToggle');
+  var backElement = document.querySelector('#backButton');
+  var loadingElement = document.querySelector('#tourLoading');
+  var currentScene = null;
   var fullscreenToggleElement = document.querySelector('#fullscreenToggle');
 
   // Detect desktop or mobile mode.
@@ -127,6 +130,12 @@
 
   // Set handler for autorotate toggle.
   autorotateToggleElement.addEventListener('click', toggleAutorotate);
+  if (backElement) backElement.addEventListener('click', goBack);
+
+  // Keyboard: Backspace / Escape retrace a step, arrows already pan the view.
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Backspace' || e.key === 'Escape') { e.preventDefault(); goBack(); }
+  });
 
   // Set up fullscreen mode, if supported.
   if (screenfull.enabled && data.settings.fullscreenButton) {
@@ -185,13 +194,82 @@ scenes.forEach(function(scene) {
     return s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;');
   }
 
-  function switchScene(scene) {
+  // ── Navigation history, so "Back" always works ──────────────────
+  // 24 of the 172 arrows in this tour are one-way: you can walk into a
+  // viewpoint with no arrow to walk back out. The history stack makes the
+  // return trip one click regardless of what the data contains.
+  var sceneHistory = [];
+
+  function updateBackButton() {
+    if (!backElement) return;
+    backElement.style.display = sceneHistory.length ? 'flex' : 'none';
+  }
+
+  function goBack() {
+    if (!sceneHistory.length) return;
+    var prev = sceneHistory.pop();
+    switchScene(findSceneById(prev.id), { yaw: prev.yaw, pitch: prev.pitch }, true);
+    updateBackButton();
+  }
+
+  // These panoramas are not north-aligned: each one has its own arbitrary
+  // heading, so carrying the current yaw across a jump points you at a wall.
+  // Instead, find the arrow in the destination that leads back here — that is
+  // the direction you arrived from — and face the opposite way, so walking
+  // forward keeps facing forward.
+  function arrivalView(fromId, toData) {
+    for (var i = 0; i < toData.linkHotspots.length; i++) {
+      if (toData.linkHotspots[i].target === fromId) {
+        return { yaw: toData.linkHotspots[i].yaw + Math.PI,
+                 pitch: toData.initialViewParameters.pitch,
+                 fov: toData.initialViewParameters.fov };
+      }
+    }
+    return null;   // no return arrow: fall back to the authored framing
+  }
+
+  var loadingTimer = null;
+
+  function setLoading(on) {
+    if (!loadingElement) return;
+    if (on) {
+      if (loadingTimer || loadingElement.classList.contains('visible')) return;
+      loadingTimer = setTimeout(function() {
+        loadingElement.classList.add('visible');
+        loadingTimer = null;
+      }, 250);
+    } else {
+      if (loadingTimer) { clearTimeout(loadingTimer); loadingTimer = null; }
+      loadingElement.classList.remove('visible');
+    }
+  }
+
+  viewer.stage().addEventListener('renderComplete', function(stable) {
+    setLoading(!stable);
+  });
+
+  function switchScene(scene, viewParams, isBack) {
     stopAutorotate();
-    scene.view.setParameters(scene.data.initialViewParameters);
+
+    if (!isBack && currentScene) {
+      var view = currentScene.view;
+      sceneHistory.push({ id: currentScene.data.id, yaw: view.yaw(), pitch: view.pitch() });
+      if (sceneHistory.length > 50) sceneHistory.shift();
+    }
+
+    var params = viewParams || scene.data.initialViewParameters;
+    scene.view.setParameters({
+      yaw: params.yaw,
+      pitch: params.pitch !== undefined ? params.pitch : scene.data.initialViewParameters.pitch,
+      fov: params.fov !== undefined ? params.fov : scene.data.initialViewParameters.fov
+    });
+
     scene.scene.switchTo();
+    currentScene = scene;
     startAutorotate();
     updateSceneName(scene);
     updateSceneList(scene);
+    updateBackButton();
   }
 
   function updateSceneName(scene) {
@@ -268,7 +346,9 @@ scenes.forEach(function(scene) {
 
     // Add click event handler.
     wrapper.addEventListener('click', function() {
-      switchScene(findSceneById(hotspot.target));
+      var fromId = currentScene ? currentScene.data.id : null;
+      var target = findSceneById(hotspot.target);
+      switchScene(target, arrivalView(fromId, target.data));
     });
 
     // Prevent touch and scroll events from reaching the parent element.

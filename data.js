@@ -1,6 +1,5 @@
 var APP_DATA = {
   "scenes": [
-  //  ----- 1 -----
     {
       "id": "0-1",
       "name": "Library and CC Front",
@@ -49,28 +48,8 @@ var APP_DATA = {
           "target": "20-23"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -1.604096870557349,
-          "pitch": -0.041673460171629984,
-          "title": "Library Side",
-          "text": "Left stairs - Way to Elements Building AB4."
-        },
-        {
-          "yaw": 1.6010882790425391,
-          "pitch": -0.14174278690120268,
-          "title": "Library Front Right",
-          "text": "Way to Lecture Hall Complex"
-        },
-        {
-          "yaw": -0.024228418831100385,
-          "pitch": -0.33759989953440517,
-          "title": "Entrance",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
-      //  ----- next -----
     {
       "id": "1-2",
       "name": "Library Front - left side",
@@ -119,28 +98,8 @@ var APP_DATA = {
           "target": "19-22"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -1.5387454411900308,
-          "pitch": -0.1024170113080416,
-          "title": "Library Front",
-          "text": "Text"
-        },
-        {
-          "yaw": -2.2431391291322793,
-          "pitch": -0.15313430444026999,
-          "title": "Entrance",
-          "text": "Text"
-        },
-        {
-          "yaw": 1.5666071189414552,
-          "pitch": -0.21063748935002025,
-          "title": "Corridor Road&nbsp;",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
-      //  ----- next -----
     {
       "id": "2-3",
       "name": "Way to Lecture Hall Complex",
@@ -183,22 +142,8 @@ var APP_DATA = {
           "target": "0-1"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": 3.0941541863691464,
-          "pitch": 0.05260992405435516,
-          "title": "LHC Lawn",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.07103120728484491,
-          "pitch": -0.11097711525499498,
-          "title": "Library Front",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
-      //  ----- next -----
     {
       "id": "3-5",
       "name": "LHC Lawn",
@@ -241,25 +186,11 @@ var APP_DATA = {
           "target": "4-6"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": 1.909761593211453,
-          "pitch": -0.11640411761768377,
-          "title": "LHC Front",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.035207817609730796,
-          "pitch": -0.18334249311019057,
-          "title": "Way to Library",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
-      //  ----- next -----
     {
       "id": "4-6",
-      "name": "6",
+      "name": "LHC Front",
       "levels": [
         {
           "tileSize": 256,
@@ -299,24 +230,11 @@ var APP_DATA = {
           "target": "3-5"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -3.0923088992326324,
-          "pitch": -0.09213884823710572,
-          "title": "Right Side of Computer Centre&nbsp;",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.2646842485992078,
-          "pitch": -0.14674186968620084,
-          "title": "LHC Lawn",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "5-7",
-      "name": "7",
+      "name": "Right Side of Computer Centre",
       "levels": [
         {
           "tileSize": 256,
@@ -356,24 +274,11 @@ var APP_DATA = {
           "target": "6-9"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": 3.1103395064294475,
-          "pitch": -0.12322371095055118,
-          "title": "LHC Lawn",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.02022934067510107,
-          "pitch": -0.15239953403383666,
-          "title": "Way to Back Side of Computer Centre",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "6-9",
-      "name": "9",
+      "name": "Back Side of Computer Centre",
       "levels": [
         {
           "tileSize": 256,
@@ -413,24 +318,11 @@ var APP_DATA = {
           "target": "5-7"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -1.5835952152195176,
-          "pitch": -0.19064796088109048,
-          "title": "Back Side Computer Centre",
-          "text": "Text"
-        },
-        {
-          "yaw": 3.126008370830319,
-          "pitch": -0.13328148396599637,
-          "title": "Way to LHC",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "7-10",
-      "name": "10",
+      "name": "Back Side Computer Centre 1",
       "levels": [
         {
           "tileSize": 256,
@@ -470,24 +362,11 @@ var APP_DATA = {
           "target": "6-9"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -0.045450286890559966,
-          "pitch": -0.16077701945863332,
-          "title": "Way to CCD",
-          "text": "Text"
-        },
-        {
-          "yaw": -2.3300426263993863,
-          "pitch": -0.04390825293896228,
-          "title": "Way to LHC",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "8-11",
-      "name": "11",
+      "name": "CCD",
       "levels": [
         {
           "tileSize": 256,
@@ -533,30 +412,11 @@ var APP_DATA = {
           "target": "11-14"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -3.0316051515018074,
-          "pitch": -0.1616125372439523,
-          "title": "Way to LHC",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.39976063613886303,
-          "pitch": 0.03499933507780284,
-          "title": "Main Entance CCD",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.8880872863413636,
-          "pitch": -0.1384294407128479,
-          "title": "Back Side Library",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "9-12",
-      "name": "12",
+      "name": "Back Side Computer Centre 2",
       "levels": [
         {
           "tileSize": 256,
@@ -602,30 +462,11 @@ var APP_DATA = {
           "target": "11-14"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -1.5314480948637055,
-          "pitch": -0.09764249677917647,
-          "title": "Way to LHC",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.02398705231787801,
-          "pitch": -0.11700235822403116,
-          "title": "Cafe Coffe Day&nbsp;",
-          "text": "Text"
-        },
-        {
-          "yaw": 2.151298457698143,
-          "pitch": -0.015037358837965087,
-          "title": "Library Back Side",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "10-13",
-      "name": "13",
+      "name": "Back side of Library through CCD",
       "levels": [
         {
           "tileSize": 256,
@@ -671,30 +512,11 @@ var APP_DATA = {
           "target": "11-14"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -0.014082380016031237,
-          "pitch": -0.20602355781099568,
-          "title": "Library and CC Entrance",
-          "text": "Text"
-        },
-        {
-          "yaw": 3.104169634861991,
-          "pitch": -0.09719552711210788,
-          "title": "Back Side Computer Centre",
-          "text": "Text"
-        },
-        {
-          "yaw": 2.447629607287137,
-          "pitch": -0.07507979584604207,
-          "title": "Back Side Library",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "11-14",
-      "name": "14",
+      "name": "Back Side Library",
       "levels": [
         {
           "tileSize": 256,
@@ -734,24 +556,11 @@ var APP_DATA = {
           "target": "10-13"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": 1.2334507526953402,
-          "pitch": -0.05589720119740349,
-          "title": "Backside Library",
-          "text": "Text"
-        },
-        {
-          "yaw": -1.3006310359092659,
-          "pitch": -0.15455667023132946,
-          "title": "Inside CCD",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "12-15",
-      "name": "15",
+      "name": "Backside Library",
       "levels": [
         {
           "tileSize": 256,
@@ -791,30 +600,11 @@ var APP_DATA = {
           "target": "11-14"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": 1.800003400436231,
-          "pitch": -0.022949359281923876,
-          "title": "Title",
-          "text": "Text"
-        },
-        {
-          "yaw": 1.800003400436231,
-          "pitch": -0.022949359281923876,
-          "title": "Towards Left Side of Library",
-          "text": "Text"
-        },
-        {
-          "yaw": -1.6655010533018686,
-          "pitch": -0.0846433360996297,
-          "title": "Towards CCD",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "13-16",
-      "name": "16",
+      "name": "Back Side of Library",
       "levels": [
         {
           "tileSize": 256,
@@ -854,24 +644,11 @@ var APP_DATA = {
           "target": "12-15"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": 0.8649042227358006,
-          "pitch": -0.14254906834067071,
-          "title": "Left Side of the Library",
-          "text": "Text"
-        },
-        {
-          "yaw": -1.315019932242281,
-          "pitch": -0.116601313396,
-          "title": "Towards CCD",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "14-17",
-      "name": "17",
+      "name": "Left Side of the Library",
       "levels": [
         {
           "tileSize": 256,
@@ -911,24 +688,11 @@ var APP_DATA = {
           "target": "15-18"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -1.923744924321312,
-          "pitch": -0.09195292591362758,
-          "title": "Towards Back Side of Library",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.24318499081906175,
-          "pitch": -0.1203944390794689,
-          "title": "Towards Corridor",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "15-18",
-      "name": "18",
+      "name": "Left Side of Library",
       "levels": [
         {
           "tileSize": 256,
@@ -968,24 +732,11 @@ var APP_DATA = {
           "target": "16-19"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -2.457685743314002,
-          "pitch": -0.08598109023004774,
-          "title": "Towards Back Side of Library",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.34626138102779613,
-          "pitch": -0.2090487463999935,
-          "title": "Towards Left Front Side of Library",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "16-19",
-      "name": "19",
+      "name": "Left Front Side of Library",
       "levels": [
         {
           "tileSize": 256,
@@ -1031,30 +782,11 @@ var APP_DATA = {
           "target": "17-20"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -0.6952621179274807,
-          "pitch": -0.172583552578633,
-          "title": "Towards Left Side of Library",
-          "text": "Text"
-        },
-        {
-          "yaw": 1.2233214318395635,
-          "pitch": -0.11133893448199217,
-          "title": "Towards Front Side of Library",
-          "text": "Text"
-        },
-        {
-          "yaw": -2.0086135930009394,
-          "pitch": -0.03955693207536903,
-          "title": "Towards Flower Garden",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "17-20",
-      "name": "20",
+      "name": "Flower Garden",
       "levels": [
         {
           "tileSize": 256,
@@ -1100,30 +832,11 @@ var APP_DATA = {
           "target": "18-21"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": 0.890661016240184,
-          "pitch": -0.11302928721950067,
-          "title": "Towards Front Side of Library",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.40198062182184024,
-          "pitch": -0.13611462621487647,
-          "title": "Towards Back Side of Library",
-          "text": "Text"
-        },
-        {
-          "yaw": -2.537055965562921,
-          "pitch": -0.13878871489304956,
-          "title": "In the Flower Garden",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "18-21",
-      "name": "21",
+      "name": "In the Flower Garden",
       "levels": [
         {
           "tileSize": 256,
@@ -1157,18 +870,11 @@ var APP_DATA = {
           "target": "17-20"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": 0.17207572773593682,
-          "pitch": -0.15828344326500243,
-          "title": "Towards Library",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "19-22",
-      "name": "22",
+      "name": "Front Side of Library",
       "levels": [
         {
           "tileSize": 256,
@@ -1214,36 +920,11 @@ var APP_DATA = {
           "target": "1-2"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -2.2291825071568603,
-          "pitch": -0.14062639272124855,
-          "title": "Towards Left Side of Library",
-          "text": "Text"
-        },
-        {
-          "yaw": -2.492952843997223,
-          "pitch": -0.18534409698956367,
-          "title": "Towards the Flower Garden",
-          "text": "Text"
-        },
-        {
-          "yaw": -2.2584222494324813,
-          "pitch": 0.13701076216329966,
-          "title": "Title",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.317870005567114,
-          "pitch": -0.0635927889437724,
-          "title": "Towards the Main Entrance of Library",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "20-23",
-      "name": "23",
+      "name": "Main Entrance Plaza",
       "levels": [
         {
           "tileSize": 256,
@@ -1283,24 +964,11 @@ var APP_DATA = {
           "target": "0-1"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": 0.04292676993290989,
-          "pitch": -0.06670295444371277,
-          "title": "Main Entrance of Library and Computer Centre",
-          "text": "Text"
-        },
-        {
-          "yaw": -3.08710035445516,
-          "pitch": -0.1791055887184072,
-          "title": "Front View of Central Library and Computer Centre",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "21-24",
-      "name": "24",
+      "name": "Main Entrance",
       "levels": [
         {
           "tileSize": 256,
@@ -1340,1387 +1008,17 @@ var APP_DATA = {
           "target": "29-48"
         },
         {
-          "yaw": 1.4639797589166479,
-          "pitch": -0.1558120096664446,
-          "rotation": 0,
-          "target": "26-29"
-        },
-        {
           "yaw": 0.5810782742326719,
           "pitch": 0.10143114358154115,
           "rotation": 0.7853981633974483,
           "target": "10-13"
-        },
-        {
-          "yaw": 3.0427329337965565,
-          "pitch": 0.032970999790297384,
-          "rotation": 0,
-          "target": "22-25"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -1.5862085918832172,
-          "pitch": -0.1345350046813074,
-          "title": "Main Entrance",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.015155566238126639,
-          "pitch": -0.09916969757813199,
-          "title": "Inside Central Library",
-          "text": "Text"
-        },
-        {
-          "yaw": 1.4731274444361437,
-          "pitch": -0.2923987498328984,
-          "title": "Computer Centre 1st Floor",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.5954677318478314,
-          "pitch": -0.024381866240634764,
-          "title": "Towards Back side of Library through CCD",
-          "text": "Text"
-        },
-        {
-          "yaw": 3.0425292739841154,
-          "pitch": -0.09803814099507235,
-          "title": "Inside Computer Centre Ground Floor",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "22-25",
-      "name": "25",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "pitch": 0,
-        "yaw": 0,
-        "fov": 1.5707963267948966
-      },
-      "linkHotspots": [
-        {
-          "yaw": 0.0837175528354237,
-          "pitch": 0.05035465610953871,
-          "rotation": 4.71238898038469,
-          "target": "23-26"
-        },
-        {
-          "yaw": -3.0381336080581125,
-          "pitch": 0.04245094273703742,
-          "rotation": 1.5707963267948966,
-          "target": "21-24"
-        },
-        {
-          "yaw": 1.567941083463027,
-          "pitch": -0.10617657271521708,
-          "rotation": 1.5707963267948966,
-          "target": "33-37"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 0.09106313543692579,
-          "pitch": -0.09068775577675581,
-          "title": "Towards Data Center",
-          "text": "Text"
-        },
-        {
-          "yaw": -3.0250459187252297,
-          "pitch": -0.09228940741848746,
-          "title": "Towards Main Entrance",
-          "text": "Text"
-        },
-        {
-          "yaw": 1.570342055078033,
-          "pitch": -0.23714997136724492,
-          "title": "Towards First Floor",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "23-26",
-      "name": "26",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "pitch": 0,
-        "yaw": 0,
-        "fov": 1.5707963267948966
-      },
-      "linkHotspots": [
-        {
-          "yaw": 0.10777468978614735,
-          "pitch": 0.06168387558071231,
-          "rotation": 0,
-          "target": "24-27"
-        },
-        {
-          "yaw": -1.4990222712826764,
-          "pitch": 0.06628693068900837,
-          "rotation": 0,
-          "target": "22-25"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 0.11151777674652763,
-          "pitch": -0.07911303947900095,
-          "title": "Data Center in the Right Side",
-          "text": "Text"
-        },
-        {
-          "yaw": -1.4886916775652175,
-          "pitch": -0.056870503893129865,
-          "title": "Towards the entrance",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "24-27",
-      "name": "27",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 0.11039607586942068,
-        "pitch": 0.020024165640375458,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": -2.915458110816548,
-          "pitch": 0.070185282996027,
-          "rotation": 1.5707963267948966,
-          "target": "23-26"
-        },
-        {
-          "yaw": 0.07160539544950772,
-          "pitch": 0.03235941520789609,
-          "rotation": 7.853981633974483,
-          "target": "25-28"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -2.9085168045988308,
-          "pitch": -0.043451125253563205,
-          "title": "Towards outside the Data Center",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.07496711164104752,
-          "pitch": -0.10429898325855014,
-          "title": "Fire Exit",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "25-28",
-      "name": "28",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": -3.059154858742776,
-        "pitch": 0.09261176608673871,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": 3.1104402630496573,
-          "pitch": 0.059905878113916344,
-          "rotation": 0,
-          "target": "24-27"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 3.1226409849304666,
-          "pitch": -0.07153401455588693,
-          "title": "Data Center",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "26-29",
-      "name": "29",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 2.402262498641595,
-        "pitch": 0.037740501123707304,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": -3.1331584872811202,
-          "pitch": 0.12151128876780604,
-          "rotation": 1.5707963267948966,
-          "target": "27-30"
-        },
-        {
-          "yaw": 1.6065425187715157,
-          "pitch": 0.2859128387133385,
-          "rotation": 3.141592653589793,
-          "target": "21-24"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -3.132506737205574,
-          "pitch": 0.017673966132463192,
-          "title": "Towards Stairs",
-          "text": "Text"
-        },
-        {
-          "yaw": 1.6108476168687815,
-          "pitch": 0.18131731943518936,
-          "title": "Ground Floor",
-          "text": "Text"
-        },
-        {
-          "yaw": 1.6256586658858314,
-          "pitch": -0.222683609171332,
-          "title": "2nd Floor",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "27-30",
-      "name": "30",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "pitch": 0,
-        "yaw": 0,
-        "fov": 1.5707963267948966
-      },
-      "linkHotspots": [
-        {
-          "yaw": 1.9963445633050565,
-          "pitch": 0.5207310213460374,
-          "rotation": 10.210176124166829,
-          "target": "33-37"
-        },
-        {
-          "yaw": -3.0479458701788893,
-          "pitch": 0.06375817960827845,
-          "rotation": 1.5707963267948966,
-          "target": "26-29"
-        },
-        {
-          "yaw": 1.9355671784521506,
-          "pitch": -0.1516226203924429,
-          "rotation": 7.0685834705770345,
-          "target": "34-38"
-        },
-        {
-          "yaw": 0.05036666369609932,
-          "pitch": 0.011075656776132092,
-          "rotation": 4.71238898038469,
-          "target": "28-31"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 1.98613884010188,
-          "pitch": 0.4021848727110964,
-          "title": "Stairs to Ground Floor",
-          "text": "Text"
-        },
-        {
-          "yaw": -3.0426829078149087,
-          "pitch": -0.0730974557999513,
-          "title": "Lift",
-          "text": "Text"
-        },
-        {
-          "yaw": 1.938404036098838,
-          "pitch": -0.29254376578398933,
-          "title": "Stairs to 1st Floor",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.05730470054057335,
-          "pitch": -0.1314320758025147,
-          "title": "Towards Office",
-          "text": "System Teams, Techical Officer's office, Pantry, BYOD Lab"
-        }
-      ]
-    },
-    {
-      "id": "28-31",
-      "name": "31",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "pitch": 0,
-        "yaw": 0,
-        "fov": 1.5707963267948966
-      },
-      "linkHotspots": [
-        {
-          "yaw": -1.584691449319937,
-          "pitch": 0.03270736997918533,
-          "rotation": 4.71238898038469,
-          "target": "27-30"
-        },
-        {
-          "yaw": -0.020404991570147857,
-          "pitch": 0.011559170437552169,
-          "rotation": 0,
-          "target": "29-32"
-        },
-        {
-          "yaw": 0.4988431580331927,
-          "pitch": 0.19227165340601715,
-          "rotation": 0.7853981633974483,
-          "target": "31-34"
-        },
-        {
-          "yaw": -0.5246859548187324,
-          "pitch": -0.06478417083112298,
-          "rotation": 0.7853981633974483,
-          "target": "32-36"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -1.590393866069892,
-          "pitch": -0.10007231525292681,
-          "title": "Towards Stairs",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.008836770442947284,
-          "pitch": -0.14045531150285306,
-          "title": "Technical Officer's Office",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.4964908778590029,
-          "pitch": 0.057880570951962085,
-          "title": "System Team's Office",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.5246859548187324,
-          "pitch": -0.06478417083112298,
-          "title": "BYOD Lab",
-          "text": "Bring Your Own Device Lab"
-        }
-      ]
-    },
-    {
-      "id": "29-32",
-      "name": "32",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": -0.16656238577344595,
-        "pitch": -0.025030207050466657,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": -0.04657169109878545,
-          "pitch": 0.05394574249504558,
-          "rotation": 1.5707963267948966,
-          "target": "28-31"
-        },
-        {
-          "yaw": 3.061440216966494,
-          "pitch": -0.0026864929997785225,
-          "rotation": 1.5707963267948966,
-          "target": "30-33"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -0.03742456991651544,
-          "pitch": -0.08900105212637044,
-          "title": "Towards outside the Offfice Area",
-          "text": "<br>"
-        },
-        {
-          "yaw": 3.072296178509035,
-          "pitch": -0.1392505740325909,
-          "title": "Fire Exit",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "30-33",
-      "name": "33",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": -2.9599359355250705,
-        "pitch": -0.15268426300786508,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": -3.103891024676045,
-          "pitch": 0.059830057665472225,
-          "rotation": 0,
-          "target": "29-32"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -3.0998748853414604,
-          "pitch": -0.08858628497788246,
-          "title": "Infront of System Teams Office",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "31-34",
-      "name": "34",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": -0.09740344934292366,
-        "pitch": 0.26234966480053856,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": 2.7488295584344034,
-          "pitch": 0.0477711213747547,
-          "rotation": 1.5707963267948966,
-          "target": "28-31"
-        },
-        {
-          "yaw": -0.9378113623978592,
-          "pitch": 0.040586884051762695,
-          "rotation": 4.71238898038469,
-          "target": "30-33"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 2.7331476286755176,
-          "pitch": -0.07385372799152812,
-          "title": "Outside the System Team office",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.9343951032310738,
-          "pitch": -0.08474837778399902,
-          "title": "Outside System Team's Office",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "32-36",
-      "name": "36",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": -0.08501834129663344,
-        "pitch": 0.14146171798042495,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": -0.7897335806217409,
-          "pitch": 0.013160847652663676,
-          "rotation": 4.71238898038469,
-          "target": "28-31"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -0.7892228000968782,
-          "pitch": -0.09150913874140443,
-          "title": "Outside BYOD Lab",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "33-37",
-      "name": "37",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 0,
-        "pitch": 0,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": -0.49107208869915553,
-          "pitch": 0.385079484603704,
-          "rotation": 1.5707963267948966,
-          "target": "22-25"
-        },
-        {
-          "yaw": -0.564559688592059,
-          "pitch": -0.46976116541939916,
-          "rotation": 1.5707963267948966,
-          "target": "27-30"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -0.4875313664271328,
-          "pitch": 0.2836184348945796,
-          "title": "Ground Floor",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.5764051651694828,
-          "pitch": -0.5851940674738216,
-          "title": "1st Floor",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "34-38",
-      "name": "38",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 0.15081826187933167,
-        "pitch": -0.09511501123639121,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": 0.1627082669111708,
-          "pitch": 0.46860256858023597,
-          "rotation": 1.5707963267948966,
-          "target": "27-30"
-        },
-        {
-          "yaw": 0.1849677675631458,
-          "pitch": -0.5543886559460347,
-          "rotation": 1.5707963267948966,
-          "target": "35-39"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 0.17225386477425175,
-          "pitch": 0.36393880180821014,
-          "title": "First Floor",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.19489356115396106,
-          "pitch": -0.6613015345866113,
-          "title": "2nd Floor",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "0-38l",
-      "name": "38L",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "pitch": 0,
-        "yaw": 0,
-        "fov": 1.5707963267948966
-      },
-      "linkHotspots": [
-        {
-          "yaw": -0.1027354395275406,
-          "pitch": 0.1397297368914998,
-          "rotation": 0,
-          "target": "1-37l"
-        },
-        {
-          "yaw": 3.0780713111132094,
-          "pitch": 0.08687355627398397,
-          "rotation": 0.7853981633974483,
-          "target": "37-41"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 3.1021332787202356,
-          "pitch": -0.058844241055906465,
-          "title": "Way to outside of CC Labs",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "1-37l",
-      "name": "37L",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 3.0365376527973247,
-        "pitch": 0.04255135198580007,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": 3.13968665569352,
-          "pitch": 0.11544881190797085,
-          "rotation": 0,
-          "target": "0-38l"
-        }
-      ],
-      "infoHotspots": []
-    },
-    {
-      "id": "35-39",
-      "name": "39",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 0.44523596877338534,
-        "pitch": 0.0400547664149169,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": 1.9279956216665912,
-          "pitch": 0.615530741818695,
-          "rotation": 3.9269908169872414,
-          "target": "34-38"
-        },
-        {
-          "yaw": -2.984345117570557,
-          "pitch": 0.1462668986452016,
-          "rotation": 1.5707963267948966,
-          "target": "36-40"
-        },
-        {
-          "yaw": 0.0645370436840409,
-          "pitch": -0.003807751638117196,
-          "rotation": 4.71238898038469,
-          "target": "37-41"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 1.9272988539275655,
-          "pitch": 0.49187996242593535,
-          "title": "Stairs Towards 1st Floor",
-          "text": "Text"
-        },
-        {
-          "yaw": -2.9777209230270003,
-          "pitch": 0.007209788930552463,
-          "title": "Lift",
-          "text": "Text"
-        },
-        {
-          "yaw": 0.07135251421379962,
-          "pitch": -0.1290573443831562,
-          "title": "Towards CC Labs",
-          "text": "2 Computer Labs for Students with a capacity of 150 computers"
-        }
-      ]
-    },
-    {
-      "id": "36-40",
-      "name": "40",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 2.504537448361015,
-        "pitch": -0.017013185335304826,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": 1.522671361889346,
-          "pitch": 0.01899993498292929,
-          "rotation": 3.141592653589793,
-          "target": "26-29"
-        },
-        {
-          "yaw": 3.1229339281081483,
-          "pitch": 0.08416976262093101,
-          "rotation": 1.5707963267948966,
-          "target": "35-39"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 1.5218548769676161,
-          "pitch": -0.06570925338397515,
-          "title": "1st Floor",
-          "text": "Text"
-        },
-        {
-          "yaw": 3.127099498443121,
-          "pitch": -0.04812198987682237,
-          "title": "Stairs Towards 1st Floor",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "37-41",
-      "name": "41",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 0.23330421633800746,
-        "pitch": 0.05256343480598957,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": 0.811646101413249,
-          "pitch": 0.15772630914791463,
-          "rotation": 0.7853981633974483,
-          "target": "38-42"
-        },
-        {
-          "yaw": -0.44866085323184457,
-          "pitch": 0.06143391945593457,
-          "rotation": 5.497787143782138,
-          "target": "41-45"
-        },
-        {
-          "yaw": 0.1962181737335822,
-          "pitch": 0.09765905955496024,
-          "rotation": 0,
-          "target": "0-38l"
-        },
-        {
-          "yaw": -1.4540727313154687,
-          "pitch": 0.07481510485727938,
-          "rotation": 0,
-          "target": "35-39"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 0.8162040401894917,
-          "pitch": 0.046266052117248435,
-          "title": "Inside CC Lab 1",
-          "text": "Text"
-        },
-        {
-          "yaw": -0.44461916674983826,
-          "pitch": -0.05751537774229121,
-          "title": "Inside CC Lab 2",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "38-42",
-      "name": "42",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 0.1317901680077327,
-        "pitch": 0.15518728371290536,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": -1.8210508192182928,
-          "pitch": 0.172861652261032,
-          "rotation": 5.497787143782138,
-          "target": "37-41"
-        },
-        {
-          "yaw": 0.1531861234526879,
-          "pitch": 0.24024470427567834,
-          "rotation": 0,
-          "target": "39-43"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -1.8216768021683887,
-          "pitch": 0.0636786570159078,
-          "title": "Outside CC Lab 1",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "39-43",
-      "name": "43",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": -3.0791457553024113,
-        "pitch": 0.21024456315749873,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": -3.018533962073615,
-          "pitch": 0.12353645076710862,
-          "rotation": 0,
-          "target": "40-44"
-        },
-        {
-          "yaw": 0.09820806457111786,
-          "pitch": 0.1247669681545247,
-          "rotation": 0,
-          "target": "38-42"
-        }
-      ],
-      "infoHotspots": []
-    },
-    {
-      "id": "40-44",
-      "name": "44",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 3.1244076564881897,
-        "pitch": -0.023817920690076377,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": -3.072347746711838,
-          "pitch": 0.21969970888231494,
-          "rotation": 0,
-          "target": "39-43"
-        },
-        {
-          "yaw": -3.093499602494493,
-          "pitch": 0.03688616448708082,
-          "rotation": 0,
-          "target": "38-42"
-        }
-      ],
-      "infoHotspots": []
-    },
-    {
-      "id": "41-45",
-      "name": "45",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": -0.1638472359015104,
-        "pitch": 0.012515103525231552,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": 1.5509508829905956,
-          "pitch": 0.18268144748266835,
-          "rotation": 7.0685834705770345,
-          "target": "37-41"
-        },
-        {
-          "yaw": 0.04676249453778958,
-          "pitch": 0.15143632240268623,
-          "rotation": 0,
-          "target": "42-46"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": 1.5525268766460822,
-          "pitch": 0.03862298532677144,
-          "title": "Outside CC Lab 2",
-          "text": "Text"
-        }
-      ]
-    },
-    {
-      "id": "42-46",
-      "name": "46",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "pitch": 0,
-        "yaw": 0,
-        "fov": 1.5707963267948966
-      },
-      "linkHotspots": [
-        {
-          "yaw": -3.0134004148817812,
-          "pitch": 0.22157827202826397,
-          "rotation": 0,
-          "target": "43-47"
-        }
-      ],
-      "infoHotspots": []
-    },
-    {
-      "id": "43-47",
-      "name": "47",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 1520,
-      "initialViewParameters": {
-        "yaw": 0.009326387259401159,
-        "pitch": -0.052563434805984244,
-        "fov": 1.325599857056214
-      },
-      "linkHotspots": [
-        {
-          "yaw": 0.08262055979397864,
-          "pitch": 0.20562114432263456,
-          "rotation": 0,
-          "target": "42-46"
-        },
-        {
-          "yaw": -0.0254225382195834,
-          "pitch": 0.01743624353826334,
-          "rotation": 5.497787143782138,
-          "target": "37-41"
         }
       ],
       "infoHotspots": []
     },
     {
       "id": "0-56",
-      "name": "56",
+      "name": "Library \u00b7 Viewpoint 56",
       "levels": [
         {
           "tileSize": 256,
@@ -2776,7 +1074,7 @@ var APP_DATA = {
     },
     {
       "id": "1-55",
-      "name": "55",
+      "name": "Library \u00b7 Viewpoint 55",
       "levels": [
         {
           "tileSize": 256,
@@ -2820,7 +1118,7 @@ var APP_DATA = {
     },
     {
       "id": "2-54",
-      "name": "54",
+      "name": "Library \u00b7 Viewpoint 54",
       "levels": [
         {
           "tileSize": 256,
@@ -2858,7 +1156,7 @@ var APP_DATA = {
     },
     {
       "id": "3-53",
-      "name": "53",
+      "name": "Library \u00b7 Viewpoint 53",
       "levels": [
         {
           "tileSize": 256,
@@ -2896,7 +1194,7 @@ var APP_DATA = {
     },
     {
       "id": "4-52",
-      "name": "52",
+      "name": "Librarian's Office & Photocopy Facility",
       "levels": [
         {
           "tileSize": 256,
@@ -2940,7 +1238,7 @@ var APP_DATA = {
     },
     {
       "id": "5-51",
-      "name": "51",
+      "name": "Library \u00b7 Viewpoint 51",
       "levels": [
         {
           "tileSize": 256,
@@ -2980,18 +1278,11 @@ var APP_DATA = {
           "target": "31-50"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -0.020616744656926755,
-          "pitch": -0.05002386209289078,
-          "title": "Librarian's Office &amp; Photocopy Facility",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "6-81",
-      "name": "81",
+      "name": "Library \u00b7 Viewpoint 81",
       "levels": [
         {
           "tileSize": 256,
@@ -3029,7 +1320,7 @@ var APP_DATA = {
     },
     {
       "id": "7-80",
-      "name": "80",
+      "name": "Library \u00b7 Viewpoint 80",
       "levels": [
         {
           "tileSize": 256,
@@ -3067,7 +1358,7 @@ var APP_DATA = {
     },
     {
       "id": "8-79",
-      "name": "79",
+      "name": "Library \u00b7 Viewpoint 79",
       "levels": [
         {
           "tileSize": 256,
@@ -3111,7 +1402,7 @@ var APP_DATA = {
     },
     {
       "id": "9-78",
-      "name": "78",
+      "name": "Library \u00b7 Viewpoint 78",
       "levels": [
         {
           "tileSize": 256,
@@ -3161,7 +1452,7 @@ var APP_DATA = {
     },
     {
       "id": "10-76",
-      "name": "76",
+      "name": "Library \u00b7 Viewpoint 76",
       "levels": [
         {
           "tileSize": 256,
@@ -3199,7 +1490,7 @@ var APP_DATA = {
     },
     {
       "id": "11-75",
-      "name": "75",
+      "name": "Library \u00b7 Viewpoint 75",
       "levels": [
         {
           "tileSize": 256,
@@ -3243,7 +1534,7 @@ var APP_DATA = {
     },
     {
       "id": "12-74",
-      "name": "74",
+      "name": "Library \u00b7 Viewpoint 74",
       "levels": [
         {
           "tileSize": 256,
@@ -3293,7 +1584,7 @@ var APP_DATA = {
     },
     {
       "id": "13-73",
-      "name": "73",
+      "name": "Library \u00b7 Viewpoint 73",
       "levels": [
         {
           "tileSize": 256,
@@ -3337,7 +1628,7 @@ var APP_DATA = {
     },
     {
       "id": "14-72",
-      "name": "72",
+      "name": "Library \u00b7 Viewpoint 72",
       "levels": [
         {
           "tileSize": 256,
@@ -3381,7 +1672,7 @@ var APP_DATA = {
     },
     {
       "id": "15-71",
-      "name": "71",
+      "name": "Library \u00b7 Viewpoint 71",
       "levels": [
         {
           "tileSize": 256,
@@ -3431,7 +1722,7 @@ var APP_DATA = {
     },
     {
       "id": "16-70",
-      "name": "70",
+      "name": "Library \u00b7 Viewpoint 70",
       "levels": [
         {
           "tileSize": 256,
@@ -3481,7 +1772,7 @@ var APP_DATA = {
     },
     {
       "id": "17-69",
-      "name": "69",
+      "name": "Library \u00b7 Viewpoint 69",
       "levels": [
         {
           "tileSize": 256,
@@ -3525,7 +1816,7 @@ var APP_DATA = {
     },
     {
       "id": "18-67",
-      "name": "67",
+      "name": "Library \u00b7 Viewpoint 67",
       "levels": [
         {
           "tileSize": 256,
@@ -3563,7 +1854,7 @@ var APP_DATA = {
     },
     {
       "id": "19-66",
-      "name": "66",
+      "name": "Library \u00b7 Viewpoint 66",
       "levels": [
         {
           "tileSize": 256,
@@ -3591,7 +1882,7 @@ var APP_DATA = {
       },
       "linkHotspots": [
         {
-          "yaw": 1.0829275254309323e-9,
+          "yaw": 1.0829275254309323e-09,
           "pitch": 0.07936586012114333,
           "rotation": 0,
           "target": "18-67"
@@ -3607,7 +1898,7 @@ var APP_DATA = {
     },
     {
       "id": "20-65",
-      "name": "65",
+      "name": "Library \u00b7 Viewpoint 65",
       "levels": [
         {
           "tileSize": 256,
@@ -3669,7 +1960,7 @@ var APP_DATA = {
     },
     {
       "id": "21-64",
-      "name": "64",
+      "name": "2nd Floor",
       "levels": [
         {
           "tileSize": 256,
@@ -3713,7 +2004,7 @@ var APP_DATA = {
     },
     {
       "id": "22-63",
-      "name": "63",
+      "name": "Library \u00b7 Viewpoint 63",
       "levels": [
         {
           "tileSize": 256,
@@ -3751,7 +2042,7 @@ var APP_DATA = {
     },
     {
       "id": "23-62",
-      "name": "62",
+      "name": "Library \u00b7 Viewpoint 62",
       "levels": [
         {
           "tileSize": 256,
@@ -3795,7 +2086,7 @@ var APP_DATA = {
     },
     {
       "id": "24-61",
-      "name": "61",
+      "name": "Library \u00b7 Viewpoint 61",
       "levels": [
         {
           "tileSize": 256,
@@ -3839,7 +2130,7 @@ var APP_DATA = {
     },
     {
       "id": "25-60",
-      "name": "60",
+      "name": "Library \u00b7 Viewpoint 60",
       "levels": [
         {
           "tileSize": 256,
@@ -3883,7 +2174,7 @@ var APP_DATA = {
     },
     {
       "id": "26-59",
-      "name": "59",
+      "name": "Library \u00b7 Viewpoint 59",
       "levels": [
         {
           "tileSize": 256,
@@ -3927,7 +2218,7 @@ var APP_DATA = {
     },
     {
       "id": "27-58",
-      "name": "58",
+      "name": "First floor",
       "levels": [
         {
           "tileSize": 256,
@@ -3973,24 +2264,11 @@ var APP_DATA = {
           "target": "21-64"
         }
       ],
-      "infoHotspots": [
-        {
-          "yaw": -1.66558012894102,
-          "pitch": 0.09001831801015925,
-          "title": "Way to second Floor",
-          "text": "Text"
-        },
-        {
-          "yaw": -2.6535124089300126,
-          "pitch": -0.343161861738956,
-          "title": "Way to 2nd Floor",
-          "text": "Text"
-        }
-      ]
+      "infoHotspots": []
     },
     {
       "id": "28-57",
-      "name": "57",
+      "name": "Library \u00b7 Viewpoint 57",
       "levels": [
         {
           "tileSize": 256,
@@ -4028,7 +2306,7 @@ var APP_DATA = {
     },
     {
       "id": "29-48",
-      "name": "48",
+      "name": "Inside Central Library",
       "levels": [
         {
           "tileSize": 256,
@@ -4066,32 +2344,19 @@ var APP_DATA = {
           "pitch": -0.05422879588622109,
           "rotation": 5.497787143782138,
           "target": "27-58"
-        }
-      ],
-      "infoHotspots": [
-        {
-          "yaw": -0.10527169660108981,
-          "pitch": -0.017358074786599786,
-          "title": "Inside Library",
-          "text": "<br>"
         },
         {
           "yaw": 3.0597601969505748,
           "pitch": -0.09316124475548904,
-          "title": "Outside Library",
-          "text": "<br>"
-        },
-        {
-          "yaw": -1.0963556416696072,
-          "pitch": -0.14177062578362687,
-          "title": "Way to first floor",
-          "text": "Text"
+          "rotation": 0,
+          "target": "21-24"
         }
-      ]
+      ],
+      "infoHotspots": []
     },
     {
       "id": "30-49",
-      "name": "49",
+      "name": "Library Reading Area",
       "levels": [
         {
           "tileSize": 256,
@@ -4118,6 +2383,12 @@ var APP_DATA = {
         "fov": 1.325599857056214
       },
       "linkHotspots": [
+        {
+          "yaw": 0.4556,
+          "pitch": 0.1073,
+          "rotation": 0,
+          "target": "27-58"
+        },
         {
           "yaw": 0.06830949890829885,
           "pitch": 0.12386345414759248,
@@ -4147,7 +2418,7 @@ var APP_DATA = {
     },
     {
       "id": "31-50",
-      "name": "50",
+      "name": "Library \u00b7 Viewpoint 50",
       "levels": [
         {
           "tileSize": 256,
